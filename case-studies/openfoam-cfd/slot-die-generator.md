@@ -25,7 +25,7 @@ Unlike a single simulation task, this task tests generalisation across a continu
 
 ## Reported platform outcomes
 
-For the completed task set, the owner reports Claude Opus 5.6 achieved full marks in 5/5 runs per task. Neon platform results were reported within the set-wide range of 2/4 or 3/5; the supplied inventory does not map the Neon result to this individual task.
+For the completed task set, the owner reports Claude Opus 5.6 achieved full marks in 5/5 runs per task. Neon platform results across the five-task set were reported as 2/5 or 3/5 per task. The supplied inventory does not preserve which result maps to this task.
 
 ## Sources and provenance
 
