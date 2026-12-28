@@ -13,6 +13,22 @@ Personal portfolio site presenting work across AI evaluation, benchmark tooling,
 - Backend API engineering and application security
 - Systems verification with C17, Verilog, AXI, Cocotb and open-source simulators
 
+## OpenFOAM CFD task engineering
+
+Five separate engineering task case studies, each with its own company-listed build date and technical focus:
+
+| Project | Company-listed build date | Focus |
+|---|---:|---|
+| [Slot-die coating bead release](case-studies/openfoam-cfd/slot-die-release.md) | 26 Dec 2025 | Multiphase battery-slurry coating bead stability |
+| [Slot-die operating-envelope bracketing](case-studies/openfoam-cfd/slot-die-envelope.md) | 27 Sep 2026 | Lower/upper releasable-film limits at two web speeds |
+| [Parameterised slot-die case generator](case-studies/openfoam-cfd/slot-die-generator.md) | 02 Dec 2025 | Generate OpenFOAM cases for in-range speed/film settings |
+| [Compressible annular air-seal generator](case-studies/openfoam-cfd/compressible-air-seal.md) | 07 Dec 2026 | Rotor seal leakage, shaft power and air temperature |
+| [Buffered labyrinth-seal assessment](case-studies/openfoam-cfd/buffered-labyrinth-seal.md) | 28 Dec 2025 | Buffer-pressure threshold across four operating conditions |
+
+The owner reports Opus 5.6 results of 5/5 for each completed task and Neon platform results of either 2/5 or 3/5 per task. The individual Neon score-to-task mapping was not retained, so no per-task score is guessed.
+
+**Date note:** these are the build dates supplied in the company task inventory. The delivered ZIP did not contain the original Git history or build receipts. GitHub publication commits are dated when this portfolio archive is actually published; the company build dates are not represented as Git commit dates.
+
 ## Selected projects
 
 | Project | What it demonstrates |
