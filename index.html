@@ -638,14 +638,15 @@
   <section id="projects">
     <div class="projects-header">
       <div>
-        <span class="sec-label">// 03 — work</span>
-        <h2 class="sec-heading">Projects</h2>
+        <span class="sec-label">// 03 — selected work</span>
+        <h2 class="sec-heading">Projects &amp; Research</h2>
       </div>
       <div class="proj-filters">
         <button class="pf active" data-filter="all" aria-label="Show all projects">All</button>
+        <button class="pf" data-filter="research" aria-label="Show engineering research projects">Engineering Research</button>
+        <button class="pf" data-filter="ai" aria-label="Show AI projects">AI &amp; Evaluation</button>
         <button class="pf" data-filter="fullstack" aria-label="Show full stack projects">Full Stack</button>
         <button class="pf" data-filter="frontend" aria-label="Show frontend projects">Frontend</button>
-        <button class="pf" data-filter="ai" aria-label="Show AI projects">AI</button>
       </div>
     </div>
 
@@ -694,80 +695,89 @@
         <span class="proj-n">05</span>
         <div>
           <div class="proj-name-main">AI Code Reviewer</div>
-          <div class="proj-stack-row"><span>Node.js</span><span>Express</span><span>Gemini API</span></div>
+          <div class="proj-stack-row"><span>Node.js</span><span>Express</span><span>Google Gemini API</span></div>
         </div>
         <span class="proj-badge">AI review API · Input guardrails</span>
         <span class="proj-arrow">↗</span>
       </a>
-      <a class="proj-item reveal" href="https://local-business-directory-rho.vercel.app/" target="_blank" rel="noopener noreferrer" data-cat="fullstack">
-        <span class="proj-n">01</span>
+
+      <a class="proj-item reveal" href="case-studies/openfoam-cfd/slot-die-release.md" target="_blank" rel="noopener noreferrer" data-cat="research">
+        <span class="proj-n">06</span>
         <div>
-          <div class="proj-name-main">Local Finder</div>
-          <div class="proj-stack-row">
-            <span>React.js</span><span>Node.js</span><span>MongoDB</span><span>Tailwind</span><span>JWT</span>
-          </div>
+          <div class="proj-name-main">Battery Slurry Slot-Die Bead Release</div>
+          <div class="proj-stack-row"><span>OpenFOAM</span><span>interFoam</span><span>Multiphase CFD</span></div>
         </div>
-        <span class="proj-badge">Location-based marketplace</span>
+        <span class="proj-badge">Company-listed build · 26 Dec 2025</span>
+        <span class="proj-arrow">↗</span>
+      </a>
+
+      <a class="proj-item reveal" href="case-studies/openfoam-cfd/slot-die-envelope.md" target="_blank" rel="noopener noreferrer" data-cat="research">
+        <span class="proj-n">07</span>
+        <div>
+          <div class="proj-name-main">Slot-Die Operating-Envelope Bracketing</div>
+          <div class="proj-stack-row"><span>OpenFOAM</span><span>interFoam</span><span>Mesh sensitivity</span></div>
+        </div>
+        <span class="proj-badge">Company-listed build · 27 Sep 2026</span>
+        <span class="proj-arrow">↗</span>
+      </a>
+
+      <a class="proj-item reveal" href="case-studies/openfoam-cfd/slot-die-generator.md" target="_blank" rel="noopener noreferrer" data-cat="research">
+        <span class="proj-n">08</span>
+        <div>
+          <div class="proj-name-main">Parameterised Slot-Die Case Generator</div>
+          <div class="proj-stack-row"><span>Python</span><span>OpenFOAM</span><span>CLI</span></div>
+        </div>
+        <span class="proj-badge">Company-listed build · 02 Dec 2025</span>
+        <span class="proj-arrow">↗</span>
+      </a>
+
+      <a class="proj-item reveal" href="case-studies/openfoam-cfd/compressible-air-seal.md" target="_blank" rel="noopener noreferrer" data-cat="research">
+        <span class="proj-n">09</span>
+        <div>
+          <div class="proj-name-main">Compressible Annular Air-Seal Generator</div>
+          <div class="proj-stack-row"><span>OpenFOAM</span><span>Compressible flow</span><span>Energy</span></div>
+        </div>
+        <span class="proj-badge">Company-listed build · 07 Dec 2026</span>
+        <span class="proj-arrow">↗</span>
+      </a>
+
+      <a class="proj-item reveal" href="case-studies/openfoam-cfd/buffered-labyrinth-seal.md" target="_blank" rel="noopener noreferrer" data-cat="research">
+        <span class="proj-n">10</span>
+        <div>
+          <div class="proj-name-main">Buffered Labyrinth-Seal Assessment</div>
+          <div class="proj-stack-row"><span>OpenFOAM</span><span>Compressible CFD</span><span>Seal flows</span></div>
+        </div>
+        <span class="proj-badge">Company-listed build · 28 Dec 2025</span>
+        <span class="proj-arrow">↗</span>
+      </a>
+
+      <a class="proj-item reveal" href="https://github.com/singhsubm/Local-Business-Directory" target="_blank" rel="noopener noreferrer" data-cat="fullstack">
+        <span class="proj-n">11</span>
+        <div>
+          <div class="proj-name-main">Local Business Directory</div>
+          <div class="proj-stack-row"><span>React</span><span>Node.js</span><span>MongoDB</span><span>JWT</span></div>
+        </div>
+        <span class="proj-badge">Listings · Booking · Role-aware access</span>
         <span class="proj-arrow">↗</span>
       </a>
 
       <a class="proj-item reveal" href="https://github.com/singhsubm/Audio-Broadcast-System" target="_blank" rel="noopener noreferrer" data-cat="fullstack">
-        <span class="proj-n">02</span>
+        <span class="proj-n">12</span>
         <div>
-          <div class="proj-name-main">Silent Disco</div>
-          <div class="proj-stack-row">
-            <span>WebRTC</span><span>Electron.js</span><span>React.js</span><span>Socket.io</span>
-          </div>
+          <div class="proj-name-main">Audio Broadcast System</div>
+          <div class="proj-stack-row"><span>WebRTC</span><span>Electron</span><span>React</span><span>Socket.IO</span></div>
         </div>
-        <span class="proj-badge">Real-time audio streaming</span>
+        <span class="proj-badge">Real-time audio · Session signalling</span>
         <span class="proj-arrow">↗</span>
       </a>
 
-      <a class="proj-item reveal" href="https://github.com/singhsubm/AI-Code-Reviewer" target="_blank" rel="noopener noreferrer" data-cat="ai">
-        <span class="proj-n">03</span>
+      <a class="proj-item reveal" href="https://github.com/singhsubm/Driver-Drowsiness-Safety" target="_blank" rel="noopener noreferrer" data-cat="research">
+        <span class="proj-n">13</span>
         <div>
-          <div class="proj-name-main">AI Code Reviewer</div>
-          <div class="proj-stack-row">
-            <span>Python</span><span>Flask</span><span>OpenAI API</span><span>JavaScript</span>
-          </div>
+          <div class="proj-name-main">Driver Drowsiness Safety Prototype</div>
+          <div class="proj-stack-row"><span>Python</span><span>OpenCV</span><span>Streamlit</span></div>
         </div>
-        <span class="proj-badge">Location-based marketplace</span>
-        <span class="proj-arrow">↗</span>
-      </a>
-
-      <a class="proj-item reveal" href="https://authentication-notes-app.onrender.com/" target="_blank" rel="noopener noreferrer" data-cat="fullstack">
-        <span class="proj-n">04</span>
-        <div>
-          <div class="proj-name-main">Secure Notes App</div>
-          <div class="proj-stack-row">
-            <span>Node.js</span><span>Express.js</span><span>MongoDB</span><span>Multer</span>
-          </div>
-        </div>
-        <span class="proj-badge">Authentication · File uploads</span>
-        <span class="proj-arrow">↗</span>
-      </a>
-
-      <a class="proj-item reveal" href="https://news-ji.vercel.app/english" target="_blank" rel="noopener noreferrer" data-cat="frontend">
-        <span class="proj-n">05</span>
-        <div>
-          <div class="proj-name-main">News App</div>
-          <div class="proj-stack-row">
-            <span>React.js</span><span>Redux Toolkit</span><span>Axios</span>
-          </div>
-        </div>
-        <span class="proj-badge">Redux-powered news reader</span>
-        <span class="proj-arrow">↗</span>
-      </a>
-
-      <a class="proj-item reveal" href="https://recipe-finder-ebon-omega.vercel.app/" target="_blank" rel="noopener noreferrer" data-cat="frontend">
-        <span class="proj-n">06</span>
-        <div>
-          <div class="proj-name-main">Recipe Finder App</div>
-          <div class="proj-stack-row">
-            <span>React.js</span><span>Redux Toolkit</span><span>Axios</span>
-          </div>
-        </div>
-        <span class="proj-badge">Recipe search interface</span>
+        <span class="proj-badge">Computer vision · Prototype validation</span>
         <span class="proj-arrow">↗</span>
       </a>
     </div>
