@@ -21,7 +21,7 @@ These case studies describe the engineering work without exposing live benchmark
 The task owner reports the following platform results for the five completed tasks:
 
 - **Claude Opus 5.6:** each completed task received full marks in 5/5 runs.
-- **Neon:** platform results across the set were reported as either 2/4 or 3/5, depending on the task. The supplied inventory did not map each result to an individual task or include platform exports/screenshots, so this portfolio records the reported range without guessing a per-task allocation.
+- **Neon:** platform results across the set were reported as either 2/5 or 3/5, depending on the task. The supplied inventory did not map each result to an individual task or include platform exports/screenshots, so this portfolio records the reported range without guessing a per-task allocation.
 
 These are reported evaluation outcomes, not independent re-runs performed as part of this repository publication. The five task packages and their grader artefacts were not run as part of this documentation-only release.
 
