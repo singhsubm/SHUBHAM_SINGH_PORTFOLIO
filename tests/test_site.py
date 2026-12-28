@@ -71,6 +71,21 @@ class PortfolioTests(unittest.TestCase):
         }
         self.assertTrue(required.issubset(set(self.parser.links)))
 
+    def test_each_openfoam_case_study_is_linked_separately(self):
+        required = {
+            "case-studies/openfoam-cfd/slot-die-release.md",
+            "case-studies/openfoam-cfd/slot-die-envelope.md",
+            "case-studies/openfoam-cfd/slot-die-generator.md",
+            "case-studies/openfoam-cfd/compressible-air-seal.md",
+            "case-studies/openfoam-cfd/buffered-labyrinth-seal.md",
+        }
+        self.assertTrue(required.issubset(set(self.parser.links)))
+        self.assertIn('data-filter="research"', self.html)
+
+    def test_company_supplied_build_dates_are_visible(self):
+        for build_date in ("26 Dec 2025", "27 Sep 2026", "02 Dec 2025", "07 Dec 2026", "28 Dec 2025"):
+            self.assertIn(build_date, self.html)
+
 
 if __name__ == "__main__":
     unittest.main()
